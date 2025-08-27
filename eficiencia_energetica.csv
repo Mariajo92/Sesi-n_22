@@ -1,0 +1,5 @@
+Edificio;Area;Consumo_Energetico_kWh;Costo_Energetico_USD;Horas_de_Uso
+Edificio A;Oficinas;1200;300;40
+Edificio B;Servidores;5000;1250;168
+Edificio C;Oficinas;1400;350;50
+Edificio D;Almacen;2000;500;60
